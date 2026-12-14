@@ -1,0 +1,20 @@
+# BiTNeT AI API บนระบบจำลอง (Staging · bitnet-stg) · WI-SV-01-01 ข้อ 6.3.4
+# deploy.sh แทนค่า @...@ แล้วติดตั้งที่ /etc/systemd/system/bitnet-stg-api.service
+[Unit]
+Description=BiTNeT AI API (Staging bitnet-stg)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@USER@
+EnvironmentFile=@BITNET_HOME@/.env
+WorkingDirectory=@BITNET_HOME@/current/USAI2025-Server-AI
+ExecStart=@VENV@/bin/python appserv-2026-macos-3.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

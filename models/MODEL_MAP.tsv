@@ -1,0 +1,5 @@
+# ชื่อไฟล์ตาม WI-SV-01-01 (วางใน /opt/bitnet/models)	ชื่อที่โค้ดโหลด (deploy.sh สร้าง symlink ใน USAI2025-Server-AI/model/)
+EfficientNetB5_456_15class.h5	modelEffNetB5_ML-unlearn_unfreezeB4-B7-R2.h5
+RandomForest_15class.pkl	modelrf_EffNet5_b5_1FC_cross_15AB_15AB.pkl
+EfficientNetB5_456_5FP.h5	B5R2b5_5FP_1FC_Full_1.h5
+YOLOv5_FanDetect.pt	Modelyolo5_FanDetect.pt

@@ -1,0 +1,18 @@
+# ห้าม commit ค่าลับ
+.env
+.env.*
+!.env.example
+# ไฟล์โมเดลแนบใน GitHub Release ไม่เก็บใน git (ไฟล์ใหญ่เกิน 100 MB)
+models/*
+!models/README.md
+!models/MODEL_MAP.tsv
+USAI2025-Server-AI/model/
+# ชุดภาพอ้างอิงไม่เก็บใน git (เป็นภาพอัลตราซาวด์)
+reference_images/
+# ผลลัพธ์และฐานข้อมูลที่แอปสร้างตอนรัน (อาจมีภาพผู้ป่วย)
+USAI2025-Server-AI/static/
+*.db
+*.log
+__pycache__/
+*.pyc
+.DS_Store
